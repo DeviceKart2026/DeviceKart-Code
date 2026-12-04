@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "DeviceKart Partner",
+    "slug": "devicekart-partners",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/app-icon.png",
+    "scheme": "devicekart-partners",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.devicekart.vendor",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.devicekart.partners",
+      "adaptiveIcon": {
+        "backgroundColor": "#0051E0",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/app-icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/Home_Page/main_logo.png",
+          "imageWidth": 180,
+          "resizeMode": "contain",
+          "backgroundColor": "#FFFFFF"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Allow DeviceKart Partner to take photos of devices during pickup."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/app-icon.png",
+          "color": "#0565E6"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "apiBaseUrl": "https://devicekart.in/api",
+      "mobileAppApiKey": "2c027eb4541d0987b235975a0345bbcee48df8f7d5bd7b6f12e67b2f8b3cebd9",
+      "razorpayKeyId": "rzp_live_TIaU075UNI3Vtf",
+      "router": {},
+      "eas": {
+        "projectId": "92080361-6c50-4665-9240-aecaf5a15c5d"
+      }
+    }
+  }
+}
