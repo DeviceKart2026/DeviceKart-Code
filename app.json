@@ -1,71 +1,105 @@
 {
   "expo": {
-    "name": "DeviceKart Partner",
-    "slug": "devicekart-partners",
+    "name": "DeviceKart",
+    "slug": "devicekart",
     "version": "1.0.1",
     "orientation": "portrait",
-    "icon": "./assets/app-icon.png",
-    "scheme": "devicekart-partners",
-    "userInterfaceStyle": "light",
+    "icon": "./assets/Main_images/app_logo.png",
+    "scheme": "devicekart",
+    "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.devicekart.vendor",
+      "bundleIdentifier": "com.devicekart.app",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
       }
     },
     "android": {
-      "package": "com.devicekart.partners",
+      "package": "com.devicekart.app",
+      "usesCleartextTraffic": true,
       "adaptiveIcon": {
-        "backgroundColor": "#0051E0",
-        "foregroundImage": "./assets/adaptive-icon.png"
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/Main_images/adaptive-icon.png"
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
       "permissions": [
-        "android.permission.RECORD_AUDIO",
-        "android.permission.CAMERA"
-      ]
+        "POST_NOTIFICATIONS",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ],
+      "notification": {
+        "icon": "./assets/Main_images/app_logo.png",
+        "color": "#2F6BFF",
+        "defaultChannel": "general-notifications"
+      }
     },
     "web": {
-      "favicon": "./assets/app-icon.png"
+      "output": "static",
+      "favicon": "./assets/Main_images/app_logo.png"
     },
     "plugins": [
       "expo-router",
       [
         "expo-splash-screen",
         {
-          "image": "./assets/Home_Page/main_logo.png",
-          "imageWidth": 180,
+          "image": "./assets/Main_images/app_logo.png",
+          "imageWidth": 120,
           "resizeMode": "contain",
-          "backgroundColor": "#FFFFFF"
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
         }
       ],
       [
-        "expo-image-picker",
+        "expo-location",
         {
-          "cameraPermission": "Allow DeviceKart Partner to take photos of devices during pickup."
+          "locationWhenInUsePermission": "Allow DeviceKart to use your location to show your city."
         }
       ],
       [
         "expo-notifications",
         {
-          "icon": "./assets/app-icon.png",
-          "color": "#0565E6"
+          "icon": "./assets/Main_images/app_logo.png",
+          "color": "#2F6BFF",
+          "defaultChannel": "general-notifications",
+          "sounds": [],
+          "enableBackgroundRemoteNotifications": true
         }
-      ]
+      ],
+      [
+        "react-native-fbsdk-next",
+        {
+          "appID": "1574636487333284",
+          "clientToken": "fbfb98707e465892518fd7026eb40c91",
+          "displayName": "DeviceKart",
+          "scheme": "fb1574636487333284",
+          "advertiserIDCollectionEnabled": true,
+          "autoLogAppEventsEnabled": true,
+          "isAutoInitEnabled": true
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow DeviceKart to upload photos of your device for sell requests."
+        }
+      ],
+      "expo-asset"
     ],
     "experiments": {
-      "typedRoutes": true
+      "typedRoutes": true,
+      "reactCompiler": true
     },
     "extra": {
       "apiBaseUrl": "https://devicekart.in/api",
       "mobileAppApiKey": "2c027eb4541d0987b235975a0345bbcee48df8f7d5bd7b6f12e67b2f8b3cebd9",
-      "razorpayKeyId": "rzp_live_TIaU075UNI3Vtf",
+      "metaAppId": "1574636487333284",
       "router": {},
       "eas": {
-        "projectId": "92080361-6c50-4665-9240-aecaf5a15c5d"
+        "projectId": "6a7d7e9d-8cca-40a7-a486-f7c5179c1b8b"
       }
     }
   }
